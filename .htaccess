@@ -8,7 +8,7 @@ RewriteRule ^github/?$ https://github.com/navikarana-labs [R=301,L]
 RewriteRule ^contact/?$ https://navikarana.io/contact/ [R=301,L]
 RewriteRule ^projects/?$ https://navikarana.io/projects/ [R=301,L]
 RewriteRule ^about/?$ https://navikarana.io/about/ [R=301,L]
-RewriteRule ^writing/?$ https://loke.sh/tags/navikarana-labs/ [R=301,L]
+RewriteRule ^writing/?$ https://loke.sh/tags/?match=all&tag=navikarana+labs&tag=series [R=301,L]
 RewriteRule ^newsletter/?$ https://loke.sh/blog/newsletter/ [R=301,L]
 RewriteRule ^ideas/?$ https://forms.gle/YA8YdPBvDRLEQEbV8 [R=301,L]
 
